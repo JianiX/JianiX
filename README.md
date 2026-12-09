@@ -1,117 +1,53 @@
-## 🌏 Hi, I’m Jiani  
+# 🌏 Hi, I’m Jiani
 
-Senior Talent Acquisition Manager & AI Headhunter focused on **high-end AI, game tech & infrastructure roles**.  
-Working with distributed teams across **US / Europe / Asia**, connecting top engineers with **real decision-makers, real budgets and real long-term opportunities**.
+I’m a Senior Talent Acquisition Manager and AI headhunter. I help distributed teams across the US, Europe, and Asia hire for AI research, game technology, and infrastructure roles.
 
-I work at the intersection of **talent, deep tech and business outcomes**.
+I also built **Career AI**, an iPhone app shaped by my experience as both a recruiter and a career changer.
 
----
+## 📱 Career AI
 
-## 🧠 What I Do
+I moved from translation and technical support into recruiting through one freelance project on Upwork. That project gave me a chance to do the work and see whether I wanted to build a career around it.
 
-### 🎯 Senior TA Manager @ A5 Labs (Remote, US-based)
-- Hiring for:
-  - **RL Infrastructure**
-  - **LLM Research & Engineering**
-  - **Gameplay AI**
-  - **C++ / CUDA High-Performance Engineering**
-  - **Anti-Cheat Systems**
-- Working directly with **founders, CTOs and core engineering leaders**
-- Building **research + engineering hybrid teams** for AI-driven game products
-- Involved in:
-  - Role design
-  - Technical bar definition
-  - Level & compensation alignment
-  - Final hiring decision support
+I built **Career AI** to help people take the same approach to their own career decisions. Start with 10 questions about how you like to work, pick a direction you’re curious about, and spend four weeks testing it through small, real-world experiments. You can record what you learn, compare two career options side by side, and practise for interviews.
 
-### 🏹 AI Headhunter @ SmartDeer
-- Specialized exclusively in **high-ticket AI & algorithm roles**
-- Working only on:
-  - **Annual package ≥ ¥1,000,000 RMB**
-  - **20%–30% fee-level mandates**
-- Focus areas:
-  - Senior AI Engineers
-  - RL / LLM Researchers
-  - AI Infra & High-Performance C++ Engineers
-- High-trust, low-frequency, **quality-first deal model**
-- I only represent:
-  - Candidates with **real engineering depth**
-  - Or **proven research-to-production impact**
+The assessment and four-week plan are free, and you can start without creating an account.
 
-### 💼 Independent Global Recruiter & HR Consultant (Upwork)
-- **Top Rated Freelancer**
-- **$35K+ USD billed**
-- Serving clients across:
-  - North America
-  - Europe
-  - Asia
-- Focus on **global, remote-first, English-speaking tech teams**
+[Download Career AI on the App Store](https://apps.apple.com/us/app/career-ai/id6800196019)
 
----
+## 🧠 Recruiting
 
-## 🧩 How I Work With Candidates
+### Senior Talent Acquisition Manager · A5 Labs
 
-I don’t operate as a “resume broker”.
+I build research and engineering teams for AI-driven games. My hiring scope includes **LLM research and engineering, RL infrastructure, Gameplay AI, C++/CUDA engineering, and Anti-Cheat systems**.
 
-For senior-level candidates, I typically support on:
-- Role & career trajectory analysis
-- Team & technical culture transparency
-- Compensation benchmarking (global-aware)
-- Interview strategy & expectation alignment
-- Offer-level decision support
+I work directly with founders, CTOs, and engineering leaders to define roles, set the technical bar, align levels and compensation, and support final hiring decisions.
 
-My principle:
-> Long-term fit beats short-term placement.
+### AI Headhunter · SmartDeer
 
----
+I focus on senior AI engineering, RL and LLM research, AI infrastructure, and high-performance C++ searches. I work on select mandates and look for candidates with deep engineering experience or a track record of turning research into production systems.
 
-## 🌱 Why I Study Computer Science
+### Independent Global Recruiter & HR Consultant · Upwork
 
-AI can already write code.  
-My goal is not to replace engineers — it’s to **understand them at a systems level**.
+**Top Rated Freelancer · $35K+ billed**
 
-I’m upgrading my technical foundation to:
-- Judge senior technical depth more accurately
-- Communicate with engineers in their native language
-- Avoid “buzzword hiring”
-- Design better **AI-powered hiring & evaluation workflows**
+I’ve worked with clients across North America, Europe, and Asia, with a focus on remote-first, English-speaking tech teams.
 
-Upgrading toward:
-> “System-aware recruiter & builder.”
+## 🤝 How I Work With Candidates
 
----
+I help senior candidates understand what they’d actually be signing up for: the team, the technical work, the compensation, and where the role could take them. I also help them prepare for interviews and think through offers.
 
-## 🧩 Current Learning Stack (For Technical Depth)
+## 🌱 What I’m Learning and Building
 
-- **CS50 (Harvard)** – C, algorithms, problem solving  
-- **C Programming** – memory, control flow, program structure  
-- **Data Structures & Algorithms** – long-term foundation  
-- **Math Refresh** – linear algebra & discrete math (for ML/RL understanding)  
-- Learning notes & small builds:
-  👉 [`cs50-learning-log`](https://github.com/JianiX/cs50-learning-log)
+I study computer science to ask better questions in technical hiring and build better recruiting tools. My current focus is **CS50, C programming, data structures and algorithms, linear algebra, and discrete math**.
 
-Not pursuing a SWE role.  
-Pursuing **technical literacy for better judgment and better systems**.
+I’m especially interested in building AI tools that help hiring teams design better interviews and evaluate candidates more consistently.
 
----
+[CS50 learning notes and projects](https://github.com/JianiX/cs50-learning-log)
 
-## 🚀 What I’m Building Toward
+## 📬 Connect
 
-- AI-powered interview & evaluation systems
-- Smarter global hiring infrastructure
-- Career acceleration tools for senior & non-traditional tech talent
+- [LinkedIn](https://www.linkedin.com/in/jiani-xing/)
+- [Upwork](https://upwork.com/freelancers/jianix)
+- [Email](mailto:Jiani.Xing@outlook.com)
 
-Long-term goal:
-> Make high-level global tech hiring **more transparent, more accurate, and less wasteful**.
-
----
-
-## 📬 Connect With Me
-
-- GitHub: **@JianiX**
-- LinkedIn: https://www.linkedin.com/in/jiani-xing/  
-- Upwork: https://upwork.com/freelancers/jianix  
-- Email: Jiani.Xing@outlook.com  
-
-If you’re a **senior AI / game / infra engineer** exploring your next high-impact role —  
-feel free to connect.
+If you’re exploring a senior role in AI, game technology, or infrastructure, feel free to reach out.
